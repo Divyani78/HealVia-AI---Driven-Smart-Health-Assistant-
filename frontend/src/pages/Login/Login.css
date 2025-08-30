@@ -1,0 +1,110 @@
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Login.css */
+
+.login-page {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background-color: 	#FAFAFA; /* teal background */
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+.bg-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+.login-box {
+  position: relative;
+  z-index: 2;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  padding: 60px 40px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+}
+
+.welcome-line {
+  font-size: 48px;
+  color: #333333;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.healvia-logo {
+  display: inline-block;
+}
+
+.heal {
+  color: #047857;
+}
+
+.via {
+  color: #047857;
+}
+
+.login-heading {
+  font-size: 32px;
+  color: #333333;
+  margin-bottom: 30px;
+  font-weight: 500;
+}
+
+.google-login-button {
+  display: inline-block;
+  transform: scale(1.3); /* Make Sign In button bigger */
+}
+
+.fade-in-heal {
+  animation: fadeHeal 2s ease-in-out;
+}
+
+.fade-in-via {
+  animation: fadeVia 2s ease-in-out;
+}
+
+@keyframes fadeHeal {
+  0% {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeVia {
+  0% {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* For responsiveness */
+@media (max-width: 768px) {
+  .welcome-line {
+    font-size: 36px;
+  }
+
+  .login-heading {
+    font-size: 24px;
+  }
+}
